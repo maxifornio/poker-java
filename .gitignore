@@ -1,0 +1,15 @@
+# NetBeans
+nbproject/private/
+build/
+dist/
+nbbuild/
+nbdist/
+nbactions.xml
+nb-configuration.xml
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Datos de usuarios generados en runtime
+poker_usuarios.json

@@ -6,7 +6,11 @@ Juego de Poker multijugador de escritorio desarrollado en Java con interfaz grá
 
 ## Capturas de pantalla
 
-> _Agregar screenshots de las pantallas principales_
+![Login](screenshots/Login.png)
+![Ingresar a mesa](screenshots/Ingresar%20a%20mesa.png)
+![Sala de espera](screenshots/Sala%20espera.png)
+![Juego](screenshots/JuegoPoker.png)
+![Admin](screenshots/Admin.png)
 
 ---
 
